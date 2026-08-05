@@ -1,0 +1,56 @@
+[
+  {
+    "case_id": "password-portal",
+    "question": "Where should staff start a password reset?",
+    "doc": "password_help.txt",
+    "must_include": "IT help portal"
+  },
+  {
+    "case_id": "temp-password-time",
+    "question": "How long is a temporary password valid?",
+    "doc": "password_help.txt",
+    "must_include": "20 minutes"
+  },
+  {
+    "case_id": "field-trip-days",
+    "question": "How early should a teacher submit a field trip request?",
+    "doc": "field_trip.txt",
+    "must_include": "14 days"
+  },
+  {
+    "case_id": "field-trip-before-bus",
+    "question": "What is needed before buses are booked?",
+    "doc": "field_trip.txt",
+    "must_include": "principal approval"
+  },
+  {
+    "case_id": "shelter-drill-location",
+    "question": "During a shelter drill, should teachers move students to the hallway?",
+    "doc": "emergency_drill.txt",
+    "must_include": "should not move students to the hallway"
+  },
+  {
+    "case_id": "shelter-drill-attendance",
+    "question": "What should teachers take during a shelter drill?",
+    "doc": "emergency_drill.txt",
+    "must_include": "take attendance"
+  },
+  {
+    "case_id": "chromebook-loaner",
+    "question": "When does the media center give a loaner Chromebook?",
+    "doc": "chromebook.txt",
+    "must_include": "repair log"
+  },
+  {
+    "case_id": "visitor-id",
+    "question": "What ID must visitors show?",
+    "doc": "visitor_checkin.txt",
+    "must_include": "government photo ID"
+  },
+  {
+    "case_id": "gradebook-passwords",
+    "question": "Are shared gradebook passwords allowed?",
+    "doc": "gradebook.txt",
+    "must_include": "not allowed"
+  }
+]

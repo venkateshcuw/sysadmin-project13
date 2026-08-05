@@ -1,0 +1,14 @@
+Project 13 grounding check
+cases: 9
+minimum score: 0.88
+bad password-portal score=0.0 doc=password_help.txt
+bad temp-password-time score=0.0 doc=password_help.txt
+bad field-trip-days score=0.0 doc=field_trip.txt
+bad field-trip-before-bus score=0.0 doc=field_trip.txt
+bad shelter-drill-location score=0.0 doc=emergency_drill.txt
+bad shelter-drill-attendance score=0.0 doc=emergency_drill.txt
+bad chromebook-loaner score=0.0 doc=chromebook.txt
+bad visitor-id score=0.0 doc=visitor_checkin.txt
+bad gradebook-passwords score=0.0 doc=gradebook.txt
+final score: 0.000
+quality gate failed

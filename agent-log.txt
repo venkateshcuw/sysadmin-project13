@@ -1,0 +1,22 @@
+Agent log for Project 13
+Venkatesh Avanigadda
+
+I used AI as a coding helper for this project. I did not use it as the person deciding the quality target.
+
+What I gave to AI:
+I asked for help making a small policy assistant, a GitHub Actions pipeline, and a simple eval script.
+
+What AI helped with:
+It helped me make the folder structure and first Python files. It also helped draft the CI stages.
+
+Where it was not correct:
+The first version sounded like a big production RAG service and had too much extra setup. It also tried to put the eval step before cheaper checks. That is not good because the eval step is the one that can cost tokens.
+
+What I changed:
+I made the assistant smaller and used fixed school policy text. I changed the pipeline order to build/install, lint, unit tests, secret scan, and eval gate last. I set the model in settings.json as gpt-4o-mini and did not use latest.
+
+My own decision:
+I set the grounded score requirement to 0.88. I chose this because policy answers should be mostly grounded before shipping. This is not a number I wanted the AI to choose for me.
+
+Final check:
+I ran the unit tests and the eval gate. I also ran a bad build mode to prove the eval can fail.

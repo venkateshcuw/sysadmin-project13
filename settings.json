@@ -1,0 +1,5 @@
+{
+  "model": "gpt-4o-mini",
+  "minimum_grounded_score": 0.88,
+  "knowledge_folder": "docs"
+}

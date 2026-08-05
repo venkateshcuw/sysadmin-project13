@@ -1,0 +1,2 @@
+Gradebook access:
+New teachers get gradebook access only after HR marks onboarding complete and the department chair approves the course list. Shared gradebook passwords are not allowed.

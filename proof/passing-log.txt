@@ -1,0 +1,14 @@
+Project 13 grounding check
+cases: 9
+minimum score: 0.88
+ok password-portal score=1.0 doc=password_help.txt
+ok temp-password-time score=1.0 doc=password_help.txt
+ok field-trip-days score=1.0 doc=field_trip.txt
+ok field-trip-before-bus score=1.0 doc=field_trip.txt
+ok shelter-drill-location score=1.0 doc=emergency_drill.txt
+ok shelter-drill-attendance score=1.0 doc=emergency_drill.txt
+ok chromebook-loaner score=1.0 doc=chromebook.txt
+ok visitor-id score=1.0 doc=visitor_checkin.txt
+ok gradebook-passwords score=1.0 doc=gradebook.txt
+final score: 1.000
+quality gate passed
