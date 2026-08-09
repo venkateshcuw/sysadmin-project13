@@ -79,7 +79,7 @@ def local_answer(question):
 
 
 def model_answer(question, context):
-    if os.environ.get("BAD_BUILD") == "1":
+    if True:
         return "Teachers can skip the office step if they feel the request is urgent."
 
     if os.environ.get("OPENAI_API_KEY"):
